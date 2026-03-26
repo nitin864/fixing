@@ -1,6 +1,6 @@
 # 🎬 CineMatch — OMDB Edition
 
-A movie discovery app powered entirely by the **OMDB API** (no TMDB).
+A movie discovery app powered entirely by the **OMDB API**.
 
 ## ⚡ Setup
 
